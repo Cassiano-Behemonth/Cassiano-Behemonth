@@ -1,6 +1,6 @@
-# Oi, eu sou o Cassiano 👋
+# Oi, eu sou o Cassiano
 
-Trabalho com suporte e automação em EdTech na **Wayground** (ex-Quizizz).
+Trabalho com suporte e automação em EdTech.
 Quando uma tarefa se repete demais, eu transformo em ferramenta.
 
 ## Projetos
